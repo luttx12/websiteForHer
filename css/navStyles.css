@@ -1,0 +1,39 @@
+.navigation-bar{
+    background-color: black;
+    color: white;
+
+    box-sizing: border-box;
+    padding: 0 1rem;
+    max-height: 4.5rem;
+
+    position:fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    border-radius: 50%;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, .9);
+}
+nav h2{
+    font-family: "Atkinson Hyperlegible Mono",Arial, Helvetica, sans-serif;
+    font-weight: 500;
+
+}
+nav button{
+    
+}
+.iconTitleContainer{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: .5rem;
+}
+
+
+
