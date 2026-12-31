@@ -1,5 +1,8 @@
 body{
     position: relative;
+    height: 100vh;
     margin: 0;
-    background-color: rgba(0, 128, 0, 0.055);
+    background-color: rgb(2, 4, 12);
+    color: white;
+    padding-top: 6rem;
 }

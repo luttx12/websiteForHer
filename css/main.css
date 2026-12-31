@@ -1,0 +1,31 @@
+.diary{
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: .5rem 2rem 2rem;
+    box-sizing: border-box;
+    border-radius: .8rem;
+    
+    background-color:darkred;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    position: relative;
+}
+.diary h1{
+    flex-basis: 100%;
+    text-align: center;
+    display: inline-block;
+}
+
+
+.her-section{
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
